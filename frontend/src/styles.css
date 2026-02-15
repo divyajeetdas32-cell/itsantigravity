@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
+}
+
+.imap-btn {
+  @apply inline-flex items-center gap-1 rounded-xl px-3 py-2 text-sm bg-zinc-100 dark:bg-zinc-800 hover:opacity-85;
+}
